@@ -1,5 +1,5 @@
-const VERSION = 'tienda-zuly-v1';
-const CORE = ['./', './index.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'];
+const VERSION = 'tienda-zuly-v2';
+const CORE = ['./', './index.html', './maintenance.js', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(VERSION).then(cache => cache.addAll(CORE)));
