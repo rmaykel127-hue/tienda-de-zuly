@@ -1,4 +1,4 @@
-const VERSION = 'tienda-zuly-v3';
+const VERSION = 'tienda-zuly-v4';
 const CORE = ['./', './index.html', './maintenance.js', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', event => {
